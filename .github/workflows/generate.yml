@@ -1,0 +1,14 @@
+name: AI Video Studio
+
+on:
+  workflow_dispatch:
+
+jobs:
+  start:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Start video studio
+        run: |
+          echo "AI Video Studio started!"
+          echo "Project: The Lost Property Office"
+          echo "YouTube publishing: Not enabled yet"
